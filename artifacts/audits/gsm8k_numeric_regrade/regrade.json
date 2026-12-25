@@ -1,0 +1,307 @@
+{
+  "levels": [
+    "frozen",
+    "separators",
+    "currency",
+    "percent_degree"
+  ],
+  "runs": [
+    {
+      "run": "baseline-qwen3-8b-gsm8k-001",
+      "condition": "base",
+      "seed": null,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1115,
+        "separators": 1136,
+        "currency": 1191,
+        "percent_degree": 1213
+      },
+      "newly_accepted": {
+        "separators": [
+          2,
+          146,
+          201,
+          246,
+          249,
+          265,
+          266,
+          299,
+          325,
+          419,
+          479,
+          505,
+          514,
+          582,
+          629,
+          642,
+          819,
+          927,
+          1009,
+          1011,
+          1285
+        ],
+        "currency": [
+          9,
+          11,
+          17,
+          27,
+          44,
+          50,
+          109,
+          115,
+          129,
+          137,
+          144,
+          165,
+          194,
+          248,
+          274,
+          280,
+          331,
+          387,
+          389,
+          405,
+          426,
+          492,
+          506,
+          507,
+          567,
+          574,
+          585,
+          641,
+          657,
+          662,
+          671,
+          698,
+          717,
+          778,
+          792,
+          795,
+          799,
+          816,
+          880,
+          902,
+          935,
+          986,
+          1041,
+          1062,
+          1086,
+          1139,
+          1193,
+          1206,
+          1219,
+          1223,
+          1257,
+          1261,
+          1272,
+          1293,
+          1313
+        ],
+        "percent_degree": [
+          14,
+          140,
+          226,
+          348,
+          393,
+          442,
+          458,
+          473,
+          562,
+          707,
+          728,
+          772,
+          806,
+          890,
+          999,
+          1079,
+          1094,
+          1152,
+          1159,
+          1179,
+          1235,
+          1239
+        ]
+      }
+    },
+    {
+      "run": "checkpoint-34787659-c710-5816-bcbb-6bc9110a23d2-train-0-sampler-weights-export-main-001-att-gsm8k-20260509-160519",
+      "condition": "attention_only",
+      "seed": 0,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1193,
+        "separators": 1204,
+        "currency": 1204,
+        "percent_degree": 1204
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          230,
+          249,
+          505,
+          610,
+          640,
+          642,
+          819,
+          829,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    },
+    {
+      "run": "checkpoint-36b8a78c-22a0-515a-aa6f-a757765df553-train-0-sampler-weights-export-main-001-att-gsm8k-20260509-161542",
+      "condition": "attention_only",
+      "seed": 1,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1196,
+        "separators": 1208,
+        "currency": 1208,
+        "percent_degree": 1208
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          201,
+          230,
+          249,
+          505,
+          610,
+          640,
+          642,
+          819,
+          829,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    },
+    {
+      "run": "checkpoint-36b8a78c-22a0-515a-aa6f-a757765df553-train-1-sampler-weights-export-main-001-att-gsm8k-20260509-162613",
+      "condition": "attention_only",
+      "seed": 2,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1194,
+        "separators": 1206,
+        "currency": 1206,
+        "percent_degree": 1206
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          201,
+          230,
+          249,
+          505,
+          610,
+          640,
+          642,
+          819,
+          829,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    },
+    {
+      "run": "checkpoint-36b8a78c-22a0-515a-aa6f-a757765df553-train-2-sampler-weights-export-main-001-all-gsm8k-20260509-163604",
+      "condition": "all_layer",
+      "seed": 0,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1186,
+        "separators": 1198,
+        "currency": 1198,
+        "percent_degree": 1198
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          201,
+          230,
+          249,
+          505,
+          610,
+          640,
+          642,
+          819,
+          829,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    },
+    {
+      "run": "checkpoint-36b8a78c-22a0-515a-aa6f-a757765df553-train-3-sampler-weights-export-main-001-all-gsm8k-20260509-164616",
+      "condition": "all_layer",
+      "seed": 1,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1190,
+        "separators": 1202,
+        "currency": 1202,
+        "percent_degree": 1202
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          201,
+          230,
+          249,
+          505,
+          610,
+          642,
+          819,
+          829,
+          997,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    },
+    {
+      "run": "checkpoint-36b8a78c-22a0-515a-aa6f-a757765df553-train-4-sampler-weights-export-main-001-all-gsm8k-20260509-165547",
+      "condition": "all_layer",
+      "seed": 2,
+      "examples": 1319,
+      "correct": {
+        "frozen": 1189,
+        "separators": 1201,
+        "currency": 1201,
+        "percent_degree": 1201
+      },
+      "newly_accepted": {
+        "separators": [
+          146,
+          201,
+          230,
+          249,
+          505,
+          610,
+          640,
+          642,
+          819,
+          829,
+          1009,
+          1206
+        ],
+        "currency": [],
+        "percent_degree": []
+      }
+    }
+  ]
+}
