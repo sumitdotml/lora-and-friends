@@ -27,6 +27,8 @@ This directory keeps runnable training entrypoints thin and moves repeated mecha
 
 These commands are intended to be run manually. Do not auto-run result-producing training commands unless the project owner explicitly asks for it.
 
+Tinker [retired `Qwen3-8B`](https://tinker-docs.thinkingmachines.ai/tinker/model-deprecations/) on 2026-12-14, so the commands below that call Tinker can no longer run. The dry runs do not call it.
+
 The dry runs need the rendered `train.jsonl` and `val.jsonl`, which are on Hugging Face and not in this repository. Without them they stop with `FileNotFoundError`. The [file map](../artifacts/huggingface_dataset_manifest.json) lists where each file goes under `local_path`.
 
 To dry-run the LR-selection artifact path without Tinker calls:
