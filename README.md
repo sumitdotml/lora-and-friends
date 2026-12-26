@@ -27,7 +27,8 @@ questions. The LoRA rows are means over the 3 seeds.
 
 The frozen rule marked 98 baseline answers wrong only because of formatting, such as `70,000` against
 `70000`. Compared as numbers, neither LoRA condition beats the baseline. The gap between the 2 LoRA
-conditions is below the 1-point threshold I set before the runs, so I declared no winner.
+conditions is below the 1-point threshold I set before the main training run, so I declared no
+winner.
 
 This rebuilds both columns from the saved predictions, with no GPU or API key:
 
