@@ -1297,7 +1297,7 @@ Sources:
 - Tinker clock cycles and pipelining: `https://tinker-docs.thinkingmachines.ai/tinker/under-the-hood/`
 - Tinker quickstart concurrent training example: `https://tinker-docs.thinkingmachines.ai/tinker/quickstart/`
 - Tinker SL hyperparameters tutorial: `https://tinker-docs.thinkingmachines.ai/tutorials/advanced/sl-hyperparams/`
-- Tinker LoRA primer: `https://tinker-docs.thinkingmachines.ai/lora-primer`
+- Tinker LoRA primer: `https://tinker-docs.thinkingmachines.ai/tinker/lora-primer/`
 - `Beware of the Batch Size: Hyperparameter Bias in Evaluating LoRA`: `https://arxiv.org/abs/2602.09492`
 
 **Next**
