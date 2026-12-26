@@ -29,6 +29,12 @@ The frozen rule marked 98 baseline answers wrong only because of formatting, suc
 `70000`. Compared as numbers, neither LoRA condition beats the baseline. The gap between the 2 LoRA
 conditions is below the 1-point threshold I set before the runs, so I declared no winner.
 
+This rebuilds both columns from the saved predictions, with no GPU or API key:
+
+```bash
+uv run scripts/regrade_gsm8k_numeric.py
+```
+
 ## Repository Map
 
 - `TODO.md`: live execution tracker for the current phase.
