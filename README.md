@@ -11,8 +11,8 @@ Machines; so many research ideas to explore! Well, I only knew LoRA conceptually
 have never done any serious finetuning before except for a hackathon, so I think this challenge I
 have set for myself is pretty nice.
 
-Current phase: dataset frozen, smoke pass cleared, and the next gate is locking
-the LoRA defaults before the small learning-rate selection run.
+Current phase: finished. The report is at
+[research.sumit.so/lora-and-friends](https://research.sumit.so/lora-and-friends).
 
 ## Repository Map
 
