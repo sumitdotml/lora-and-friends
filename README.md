@@ -14,6 +14,21 @@ have set for myself is pretty nice.
 Current phase: finished. The report is at
 [research.sumit.so/lora-and-friends](https://research.sumit.so/lora-and-friends).
 
+## Results
+
+I trained both LoRA conditions at rank 8 with 3 seeds each and scored them on the 1,319 `GSM8K` test
+questions. The LoRA rows are means over the 3 seeds.
+
+| Condition | Frozen scoring rule | Compared as numbers |
+| --- | ---: | ---: |
+| Untouched baseline | 84.53% | 91.96% |
+| Attention-only LoRA | 90.55% | 91.43% |
+| All-layer LoRA | 90.09% | 91.00% |
+
+The frozen rule marked 98 baseline answers wrong only because of formatting, such as `70,000` against
+`70000`. Compared as numbers, neither LoRA condition beats the baseline. The gap between the 2 LoRA
+conditions is below the 1-point threshold I set before the runs, so I declared no winner.
+
 ## Repository Map
 
 - `TODO.md`: live execution tracker for the current phase.
